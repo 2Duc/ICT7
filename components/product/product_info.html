@@ -1,0 +1,251 @@
+<head>
+    <link rel="stylesheet" href="./bootstrap/css/bootstrap.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #ffff;
+            font-family: system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            padding: 10px 20px;
+        }
+
+        .product-info {
+            margin: 0 10px 0;
+            width: 1000px;
+            height: 600px;
+        }
+
+        .row{
+            display: flex;
+            flex-wrap: wrap;
+            margin-bottom: 8px;
+        }
+
+        .col-4{
+            flex: 0 0 50%;
+            margin-right: 15px;
+            max-width: 50%;
+        }
+        .col-4 p{
+            /* không xuống dòng */
+            white-space: nowrap;
+        }
+        /* .info {
+            font-weight: 600;
+        } */
+
+        .container {
+            margin: 10px 0;
+            width: 500px;
+            height: 50px;
+            border: 2px dashed #EEB1B1;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+        }
+        .container p {
+            width: 1000px;
+            padding: 10px;
+        }
+        .detail-info p {
+            font-size: 12px;
+            line-height: 0.5;
+            margin: 5px 0;
+        }
+        .cost-title{
+            padding: 10px;
+            font-weight: 500;
+        }
+        .cost {
+            color: #E45858;
+            font-weight: bold;
+        }
+        .cost-unit {
+            color: #E45858;
+            font-weight: bold;
+            font-size: 13px; 
+        }
+        .cost-note {
+            color: #808080;
+        }
+        .product-info p  {
+            margin: 8px 0;
+            line-height: 1.4;
+        }
+        .gray-line{
+            width: 500px;
+            margin-top: 20px;
+            border: 1px solid #D1D0D0;
+        }
+        .row {
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+        }
+        .quantity-table {
+            display: table;
+            table-layout: fixed;
+            border-collapse: collapse;
+            border: 1px solid #d1d0d0;
+            margin: 16px 0 0 0;
+            width: auto;
+            overflow: hidden;
+        }
+        /* .quantity-table-cell {
+            display: table-cell;
+            vertical-align: middle;
+            text-align: center;
+            border: 1px solid #d1d0d0;
+            cursor: pointer;
+            user-select: none;
+            transition: all 0.15s ease;
+            font-weight: 600;
+        } */
+        .qty-group button {
+            background-color: white;
+            border: 1px solid #d1d0d0;
+            font-weight: 700;
+            transition: all 0.15s ease;
+        }
+
+        .qty-btn-control {
+            width: 50px;
+            height: 60px;
+            font-size: 32px;
+            cursor: pointer;
+        }
+
+        .qty-number-control {
+            width: 70px;
+            height: 60px;
+            font-size: 28px;
+            cursor: default;
+            border-left: none;
+            border-right: none;
+        }
+        .buttons-row {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            gap: 1px;
+            margin-top: 1px;
+            width: 100%;
+        }
+        .elevated-button {
+            margin-top: 15px;
+            width: 245px;
+            height: 45px;
+            border: 1px solid #000000;
+            background-color: #FB6565;
+            align-items: center;
+            justify-content: center;
+            display: flex;
+            cursor: pointer;
+            transition: opacity 0.2s, transform 0.05s;
+        }
+        .elevated-button p {
+            padding: 0;
+            color: #ffffff;
+            margin: 0;
+            text-align: center;
+        }
+        .outlined-button {
+            margin-top: 15px;
+            width: 240px;
+            height: 45px;
+            border: 1px solid #FB6565;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .outlined-button p {
+            padding: 0;
+            color: #FB6565;
+            text-align: center;
+            margin: 0;
+        }
+        .rounds-row {
+            display: flex;
+            flex-direction: row;
+            gap: 5px;
+            margin-top: 24px;
+            align-items: center;
+        }
+        .round {
+            margin: 10px;
+            padding: 10px;
+            height: 66px;
+            width: 66px;
+            border: 1px solid #D1D0D0;
+            border-radius: 100%;
+            display: flex;
+            align-items: center;
+            background-color: white;
+            transition: box-shadow 0.2s, transform 0.1s;
+            cursor: pointer;
+        }
+
+        #heart, #bar-chart {
+            margin: 11px;
+        }
+    </style>
+</head>
+<body>
+    <div class="product-info">
+        <h2>Phần mềm Excel LTSC 2024 bản quyền</h2>
+        <div class="row">
+            <div class="col-4">
+                <p>Mã SP: <span class="info">MSEXCEL-LTSC-2024</span></p>
+            </div>
+            <div class="col-4">
+                <p>Trạng thái hàng hóa: <span class="info">Còn hàng</span></p>
+            </div>
+        </div>
+        <div class="container">
+            <p><span class="cost-title">Giá bán:</span> <span class="cost">4.323.000</span> <span class="cost-unit">đ</span> <span class="cost-note">[Giá đã có VAT]</span></p>
+        </div>
+        <div class="detail-info">
+            <p><b>Hãng</b> : Microsoft</p>
+            <p><b>Dòng sản phẩm</b> : Microsoft Office</p>
+            <p><b>Thời hạn sản phẩm</b> : Bản quyền vĩnh viễn</p>
+            <p><b>Khách hàng mục tiêu</b> : Doanh nghiệp</p>
+            <p><b>Hình thức cho phép</b> : License theo tài khoản</p>
+            <p><b>Nhóm giải pháp</b> : Phần mềm Office</p>
+        </div>
+        <div class="gray-line"></div>
+        <!-- <div class="quantity-table">
+            <div class="row g-0 qty-row">
+                <div class="col-2 qty-btn" id="btn-minus">-</div>
+                <div class="col-4 qty-number" id="quantity-number">1</div>
+                <div class="col-2 qty-btn" id="btn-plus">+</div>
+            </div>
+        </div> -->
+        <div class="btn-group mt-3" role="group">
+            <button type="button" class="qty-btn-control">-</button>
+            <button type="button" class="qty-number-control">1</button>
+            <button type="button" class="qty-btn-control">+</button>
+        </div>
+        <div class="buttons-row">
+            <div class="elevated-button">
+                <p>Mua ngay</p>
+            </div>
+            <div class="outlined-button">
+                <p>Thêm vào giỏ</p>
+            </div>
+        </div>
+        <div class="rounds-row">
+            <div class="round" id="heartRound">
+                <img id="heart" src="./assets/heart_icon.svg" alt="">
+            </div>
+            <div class="round" id="chartRound">
+                <img id="bar-chart" src="./assets/bar_chart_icon.svg" alt="">
+            </div>
+        </div>
+    </div>
+</body>

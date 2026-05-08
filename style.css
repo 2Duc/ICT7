@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    overflow-y: auto;
+    overflow-x: hidden;
+    width: 100%; 
+}
+body {
+    margin: 0;
+    padding: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    width: 100%;
+}
+.product-showcase{
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px;
+    margin-bottom: 0;
+    align-items: start;
+}
+.left-column {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-right: 0;
+    width: 100%;
+}
+.reviews-product-para {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0;
+}
+.row {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.col-7 {
+    flex: 1;
+}
+iframe[src*="product_card"] {
+    margin: 0;
+    width: 800px;
+    height: 450px;
+}
+iframe[src*="commitment_card"] {
+    margin: -90px 0 0 0;
+    width: 800px;
+    height: 180px;
+}
+iframe[src*="product_info"] {
+    width: 1200px;
+    height: 700px;
+}
+iframe[src*="ask_ai_assistant"] {
+    margin: -70px 0 0 0;
+    width: 800px;
+    height: 280px;
+}
+
+/* .reviews-product-para iframe {
+    border: none;
+    border-radius: 16px;
+    flex: 1;               /* Tự động chia đều không gian 
+    min-width: 350px;      /* Đảm bảo không bị quá hẹp trên mobile 
+    height: 500px;         /* Chiều cao chung 
+} */
+iframe[src*="review"] {
+    margin: -25px 0 0 10px;
+    width: 1000px;
+    height: 500px;
+}
+iframe[src*="product_technical_parameter"] {
+    margin: -15px 0 0 -270px;
+    width: 800px;
+    height: 700px;
+}
+#chatToggle {
+    display: none;
+}
+.chat-sidebar {
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: 500px;
+    height: 100vh;
+    background: white;
+    transform: translateX(100%);
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    /* box-shadow: -6px 0 20px rgba(0, 0, 0, 0.2); */
+    z-index: 9999;
+    overflow: hidden;
+}
+#chatToggle:checked ~ .chat-sidebar {
+    transform: translateX(0);
+}
+.close-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 34px;
+    height: 34px;
+    background: #EA7678;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 10000;
+}
+.chat-sidebar iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+/* iframe[src*="./product_technical_parameter"] {
+    margin: 20px;
+    width: 100%;
+    height: 700px;
+} */

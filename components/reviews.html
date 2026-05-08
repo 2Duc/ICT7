@@ -1,0 +1,86 @@
+<head>
+    <style>
+        body {
+            font-family: system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+        }
+        .review {
+            margin-left: 10px;
+        }
+        .container {
+            width: 700px;
+            height: 330px;
+            border-top: 1px solid #808080;
+            border-left: 1px solid #808080;
+            border: 1px solid #a0a0a0;
+            /* box-shadow: 2px 2px 2px 0 #808080; */
+            border-radius: 10px;
+            align-items: center;
+            padding: 0 10px 5px;
+            margin: 10px 0 0 5px;
+        }
+        .title {
+            /* border: 2px solid #000000; */
+            width: fit-content;
+            border-radius: 10px;
+            margin: 10px 0 0 10px;
+        }
+        .title p {
+            margin: 0;
+            padding: 5px;
+            font-weight: 500px;
+            font-size: 20px;
+        }
+        img {
+            width: 150px;
+            height: 150px;
+            align-items: center;
+            margin: 40px 100px 50px 150px;
+            padding: 10px 20px 20px 20px;
+        }
+        .fullname-text-field {
+            height: 40px;
+            width: 80%;
+            border: 1px solid #e3dfdf;
+            background-color: white;
+        }
+        textarea {
+            height: 80px;
+            width: 80%;
+            border: 1px solid #e3dfdf;
+            background-color: white;
+        }
+        .send-review-button{
+            height: 40px;
+            width: 110px;
+            background-color: #0088CC;
+            align-items: center;
+        }
+        .send-review-button p {
+            color: #F0F0F0;
+            font-size: small;
+            padding: 10px 10px;
+            text-wrap: nowrap;
+        }
+    </style>
+</head>
+<body>
+    <div class="review">
+        <!-- <div class="fullname-border">
+            <p>ĐÁNH GIÁ SẢN PHẨM</p>
+        </div> -->
+        <div class="title">
+            <p>ĐÁNH GIÁ SẢN PHẨM</p>
+        </div>
+        <div class="container">
+            <p id="review">Đánh giá</p>
+            <p id="fullname">Họ & tên</p>
+            <div class="fullname-text-field"></div>
+            <p id="comment">Bình luận</p>
+            <textarea name="" id=""></textarea>
+            <div class="send-review-button">
+                <p>GỬI ĐÁNH GIÁ</p>
+            </div>
+        </div>
+    </div>
+    
+</body>
