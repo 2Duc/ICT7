@@ -19,7 +19,7 @@
             height: 600px;
         }
 
-        .row{
+        /* .row{
             display: flex;
             flex-wrap: wrap;
             margin-bottom: 8px;
@@ -31,9 +31,9 @@
             max-width: 50%;
         }
         .col-4 p{
-            /* không xuống dòng */
+            không xuống dòng
             white-space: nowrap;
-        }
+        } */
         /* .info {
             font-weight: 600;
         } */
@@ -181,22 +181,31 @@
             margin-top: 24px;
             align-items: center;
         }
-        .round {
-            margin: 10px;
-            padding: 10px;
-            height: 66px;
-            width: 66px;
+        .heart {
+            margin: 13px 0 0 5px;
+            padding: 12px;
+            height: 45px;
+            width: 45px;
             border: 1px solid #D1D0D0;
-            border-radius: 100%;
+            border-radius: 10px;
             display: flex;
             align-items: center;
             background-color: white;
             transition: box-shadow 0.2s, transform 0.1s;
             cursor: pointer;
         }
-
-        #heart, #bar-chart {
-            margin: 11px;
+        .bar-chart {
+            margin: 13px 0 0 5px;
+            padding: 10px;
+            height: 45px;
+            width: 45px;
+            border: 1px solid #D1D0D0;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            background-color: white;
+            transition: box-shadow 0.2s, transform 0.1s;
+            cursor: pointer;
         }
     </style>
 </head>
@@ -205,10 +214,10 @@
         <h2>Phần mềm Excel LTSC 2024 bản quyền</h2>
         <div class="row">
             <div class="col-4">
-                <p>Mã SP: <span class="info">MSEXCEL-LTSC-2024</span></p>
+                <p>Mã SP: <span class="info" style="font-weight: 500;">MSEXCEL-LTSC-2024</span></p>
             </div>
             <div class="col-4">
-                <p>Trạng thái hàng hóa: <span class="info">Còn hàng</span></p>
+                <p>Trạng thái hàng hóa: <span class="info" style="color: green;">Còn hàng</span></p>
             </div>
         </div>
         <div class="container">
@@ -242,13 +251,11 @@
             <div class="outlined-button">
                 <p>Thêm vào giỏ</p>
             </div>
-        </div>
-        <div class="rounds-row">
-            <div class="round" id="heartRound">
-                <img id="heart" src="./assets/heart_icon.svg" alt="">
+            <div class="heart">
+                <img src="./assets/heart_icon.svg" alt="">
             </div>
-            <div class="round" id="chartRound">
-                <img id="bar-chart" src="./assets/bar_chart_icon.svg" alt="">
+            <div class="bar-chart">
+                <img src="./assets/bar_chart_icon.svg" alt="">
             </div>
         </div>
     </div>
