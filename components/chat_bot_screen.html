@@ -101,7 +101,6 @@
         }
         body {
             height: 100vh;
-            background-color: white;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -122,6 +121,23 @@
             color: white;
             padding: 15px;
         }
+        .close-btn {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background: #EA7678;
+            color: white;
+            font-size: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 1001;
+            text-decoration: none;
+        }
         .body {
             flex: 1;
             color: white;
@@ -141,7 +157,7 @@
             margin: 15px;
         }
         .user_message {
-            margin-left: auto;
+            margin-right: auto;
             background-color: rgb(243, 222, 222);
             color: black;
         }
@@ -200,6 +216,7 @@
     <div class="container">
         <div class="header">
             <h1>Trợ lý AI</h1>
+            <label for="chatToggle" class="close-btn">x</label>
         </div>
         <div class="body">
             <p class="message">Hello</p>
@@ -209,7 +226,6 @@
             <form action="">
                 <input type="text" placeholder="Nhập câu hỏi">
                 <i class="bi bi-send-fill"></i>
-                <!-- <button>Nhập</button> -->
             </form>
         </div>
     </div>

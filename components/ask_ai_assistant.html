@@ -62,7 +62,7 @@
         .left-container {
             flex: 1;
         }
-        .right-container {
+        /* .right-container {
             position: fixed;
             right: 0;
             top: 0;
@@ -83,8 +83,8 @@
         }
         #chatToggle:checked ~ .right-container {
             transform: translateX(0);
-        }
-        .close-btn {
+        } */
+        /* .close-btn {
             position: absolute;
             top: 10px;
             right: 10px;
@@ -100,8 +100,8 @@
             cursor: pointer;
             z-index: 1001;
             text-decoration: none;
-        }
-        .open-btn {
+        } */
+        .open-label {
             background-color: #FB6565;
             border-radius: 50px;
             width: 130px;
@@ -118,9 +118,9 @@
             text-align: center;
             text-decoration: none;
         }
-        /* .open-btn:hover {
+        .open-label:active {
             background-color: #de5858;
-        } */
+        }
         /* Style cho container chính */
         .container {
             width: 750px;
@@ -133,7 +133,7 @@
             margin: 0 0 5px -5px;
         }
         .sub-container {
-            width: 100%;
+            /* width: fit-content; */
             height: 25px;
             background-color: #EEB1B1;
             border-radius: 50px;
@@ -158,25 +158,19 @@
     </style>
 </head>
 <body>
-    <div class="left-container">
-        <div class="container">
-            <div class="title"><b>Hỏi trợ lý AI</b></div>
-            <div class="sub-container"></div>
-            <div class="sub-container"></div>
-            <div class="sub-container"></div>
-            <div class="sub-container"></div>
-            <div class="sub-container"></div>
-            <div class="last-row">
-                <div class="sub-container"></div>
-                <!-- <button class="open-btn">
-                    Hỏi điều gì khác
-                </button> -->
-                <label for="chatToggle" class="open-btn">Hỏi điều gì khác</label>
-            </div>
-        </div>
-    </div>
-    <div class="right-container">
+    
+    <!-- <div class="right-container">
         <iframe src="./chat_bot_screen.html" frameborder="0"></iframe>
         <label for="chatToggle" class="close-btn">x</label>
-    </div>
+    </div> -->
+    <!-- <div class="modal fade" id="chatModal" data-bs-keyboard="false" tabindex="-1" aria-labelledby="chatModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header" style="background-color: #EA7678; color: white;">
+                    <h5 class="modal-title">Trợ lý AI</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+            </div>
+        </div>
+    </div> -->
 </body>

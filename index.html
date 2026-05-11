@@ -7,11 +7,32 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div class="bread-cumb-container">
+        <div class="breadcumb">
+            <img id="home" src="./assets/home_icon.svg" alt="">
+            <img src="./assets/chevron_right_icon.svg" alt="">
+            <p>PHẦN MỀM EXCEL LTSC 2024 BẢN QUYỀN</p>
+        </div>
+    </div>
     <div class="product-showcase">
         <div class="left-column">
             <iframe src="./components/product_card.html" frameborder="0"></iframe>
             <iframe src="./components/commitment_card.html" frameborder="0"></iframe>
-            <iframe src="./components/ask_ai_assistant.html" frameborder="0"></iframe>
+            <div class="left-container">
+                <div class="container">
+                    <div class="title"><b>Hỏi trợ lý AI</b></div>
+                    <div class="sub-container"></div>
+                    <div class="sub-container"></div>
+                    <div class="sub-container"></div>
+                    <div class="sub-container"></div>
+                    <div class="sub-container"></div>
+                    <div class="last-row">
+                        <div class="sub-container"></div>
+                        <label for="chatToggle" class="open-label">Hỏi điều gì khác</label>
+                        <!-- <button class="open-btn" data-bs-toggle="modal" data-bs-target="#chatModal">Hỏi điều gì khác</button> -->
+                    </div>
+                </div>
+            </div>
         </div>
         <iframe src="./components/product/product_info.html" frameborder="0"></iframe>
     </div>
@@ -27,9 +48,22 @@
     </div>
     <input type="checkbox" id="chatToggle">
     <div class="chat-sidebar">
-        <label for="chatToggle" class="close-btn">x</label>
-            <iframe src="./components/chat_bot_screen.html" frameborder="0"></iframe>
+        <div class="container">
+            <div class="header">
+                <h1>Trợ lý AI</h1>
+                <label for="chatToggle" class="close-btn">x</label>
+            </div>
+            <div class="body">
+                <p class="message">Hello</p>
+                <div class="message user_message">Hi</div>
+            </div>
+            <div class="footer">
+                <form action="">
+                    <input type="text" placeholder="Nhập câu hỏi">
+                    <i class="bi bi-send-fill"></i>
+                </form>
+            </div>
+        </div>
     </div>
-    
 </body>
 </html>

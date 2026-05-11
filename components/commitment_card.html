@@ -29,6 +29,22 @@
             flex: 1;
             padding: 0 10px;
         }
+        .co, .cod, .bill, .refresh {
+            display: flex;
+            flex-direction: row;
+
+        }
+        .cod, .refresh {
+            margin: 5px 0 0 -1px;
+
+        }
+        .co p, .bill p {
+            margin: -10px 0 0 2px;
+
+        }
+        .cod p, .refresh p {
+            margin: -10px 0 0 -1px;
+        }
         p{
             align-items: start;
             margin: 0 0 0 20px;
@@ -41,12 +57,25 @@
         <b>ICT7 cam kết bán hàng :</b>
         <div class="row">
             <div class="col-4">
-                <p>Hàng chính hãng, đầy đủ CO/CQ</p>
-                <p>Hỗ trợ thanh toán COD</p>
+                <div class="co">
+                    <img src="./assets/card_icon.svg" alt="">
+                    <p>Hàng chính hãng, đầy đủ CO/CQ</p>
+                </div>
+                <div class="cod">
+                    <img src="./assets/truck_icon.svg" alt="">
+                    <p>Hỗ trợ thanh toán COD</p>
+                </div>
+                
             </div>
             <div class="col-4">
-                <P>Đầy đủ hóa đơn VAT</P>
-                <P>Hỗ trợ trả trong 7 ngày</P>
+                <div class="bill">
+                    <img src="./assets/bill_icon.svg" alt="">
+                    <p>Đầy đủ hóa đơn VAT</p>
+                </div>
+                <div class="refresh">
+                    <img src="./assets/refresh_icon.svg" alt="">
+                    <p>Hỗ trợ trả trong 7 ngày</p>
+                </div>
             </div>
         </div>
     </div>
