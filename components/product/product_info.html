@@ -81,17 +81,23 @@
             margin-top: 20px;
             border: 1px solid #D1D0D0;
         }
-        .row {
+        /* .row {
             display: flex;
             flex-direction: row;
             gap: 20px;
+        } */
+        .number {
+            padding: 0;
+            margin: 0;
+            font-size: 30px;
+            line-height: 60px;
         }
         .quantity-table {
             display: table;
             table-layout: fixed;
             border-collapse: collapse;
             border: 1px solid black;
-            margin: 16px 0 0 0;
+            margin: 16px 5px 0 0;
             width: auto;
             overflow: hidden;
         }
@@ -239,10 +245,17 @@
                 <div class="col-2 qty-btn" id="btn-plus">+</div>
             </div>
         </div> -->
-        <div class="btn-group mt-3" role="group">
-            <button type="button" class="qty-btn-control">-</button>
-            <input type="text" class="qty-number-control" value="1">
-            <button type="button" class="qty-btn-control">+</button>
+        <div class="row" style="align-items: center; margin-top: 20px; margin-right: 300px;">
+            <div class="col-3">
+                <b class="number">Số lượng:</b>
+            </div>
+            <div class="col-6">
+                <div class="btn-group mt-3" role="group">
+                    <button type="button" class="qty-btn-control">-</button>
+                    <input type="text" class="qty-number-control" value="1">
+                    <button type="button" class="qty-btn-control">+</button>
+                </div>
+            </div>
         </div>
         <div class="buttons-row">
             <div class="elevated-button">
