@@ -90,7 +90,7 @@
             display: table;
             table-layout: fixed;
             border-collapse: collapse;
-            border: 1px solid #d1d0d0;
+            border: 1px solid black;
             margin: 16px 0 0 0;
             width: auto;
             overflow: hidden;
@@ -129,6 +129,7 @@
             cursor: default;
             border-left: none;
             border-right: none;
+            text-align: center;
         }
         .buttons-row {
             display: flex;
@@ -231,7 +232,7 @@
         </div> -->
         <div class="btn-group mt-3" role="group">
             <button type="button" class="qty-btn-control">-</button>
-            <button type="button" class="qty-number-control">1</button>
+            <input type="text" class="qty-number-control" value="1">
             <button type="button" class="qty-btn-control">+</button>
         </div>
         <div class="buttons-row">
