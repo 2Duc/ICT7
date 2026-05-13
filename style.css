@@ -70,7 +70,7 @@ p {
 .container {
     width: 750px;
     /* height: 210px; */
-    background-color: #F4D0D0;
+    background-color: #EEB1B1;
     border-radius: 10px;
     margin: 10px 0 0 35px;
     padding: 16px 20px 20px 20px;
@@ -95,10 +95,24 @@ b {
     flex-direction: row; */
     width: 100%;
     height: 25px;
-    background-color: #EEB1B1;
+    background-color: #F4D0D0;
     /* margin: 10px; */
     border-radius: 50px;
     margin-bottom: 10px;
+    padding: 0 0 0 8px;
+    color: black;
+}
+.sub-container-2 {
+    /* display: flex;
+    flex-direction: row; */
+    width: 100%;
+    height: 100%;
+    background-color: #F4D0D0;
+    /* margin: 10px; */
+    border-radius: 50px;
+    margin-bottom: 10px;
+    padding: 0 10px 0 15px;
+    color: black;
 }
 .last-row {
     display: flex;
@@ -191,9 +205,7 @@ p {
 .sub-container {
     /* width: fit-content; */
     height: 25px;
-    background-color: #EEB1B1;
-    border-radius: 50px;
-    margin-bottom: 10px;
+    
 }
 .last-row {
     display: flex;
@@ -250,6 +262,7 @@ iframe[src*="commitment_card"] {
 iframe[src*="product_info"] {
     width: 1200px;
     height: 700px;
+    margin-right: 0;
 }
 
 /* .reviews-product-para iframe {
@@ -264,7 +277,7 @@ iframe[src*="review"] {
     top: 20px;
     margin: 0;
     padding: 0px 0 0 5px;
-    width: 1200px;
+    width: 1000px;
     height: auto;
     min-height: 400px;
     overflow: hidden;
@@ -323,6 +336,25 @@ iframe[src*="product_technical_parameter"] {
 } */
 #chatToggle {
     display: none;
+}
+.chat-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    /* backdrop-filter: blur(3px); Tùy chọn: làm mờ nền */
+    z-index: 9998;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.4s cubic-bezier(0.4, 0, 0.2, 0.1), visibility 0.4s ease;
+    pointer-events: none;
+}
+#chatToggle:checked ~ .chat-overlay {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
 }
 .chat-sidebar {
     position: fixed;
@@ -394,6 +426,7 @@ form img {
     height: 30px;
     width: 30px;
 }
+
 .message {
     background-color: #EA7678;
     padding: 10px;

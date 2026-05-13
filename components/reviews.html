@@ -40,14 +40,21 @@
         .fullname-text-field {
             height: 40px;
             width: 80%;
-            border: 1px solid #e3dfdf;
             background-color: white;
+        }
+        .fullname-text-field input {
+            width: 100%;
+            height: 100%;
+            border: 1px solid #e3dfdf;
         }
         textarea {
             height: 80px;
             width: 80%;
             border: 1px solid #e3dfdf;
             background-color: white;
+        }
+        input, textarea:active {
+            border: 1px solid black;
         }
         .send-review-button{
             height: 40px;
@@ -74,7 +81,9 @@
         <div class="container">
             <p id="review">Đánh giá</p>
             <p id="fullname">Họ & tên</p>
-            <div class="fullname-text-field"></div>
+            <div class="fullname-text-field">
+                <input type="text">
+            </div>
             <p id="comment">Bình luận</p>
             <textarea name="" id=""></textarea>
             <div class="send-review-button">

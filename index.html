@@ -24,16 +24,16 @@
             <div class="left-container">
                 <div class="container">
                     <div class="title"><b>Hỏi trợ lý AI</b></div>
-                    <div class="sub-container"></div>
-                    <div class="sub-container"></div>
-                    <div class="sub-container"></div>
-                    <div class="sub-container"></div>
-                    <div class="sub-container"></div>
-                    <div class="last-row">
-                        <div class="sub-container"></div>
+                    <label for="chatToggle" class="sub-container">Phần mềm này có tác dụng gì?</label>
+                    <label for="chatToggle" class="sub-container">Sử dụng phần mềm có an toàn/bảo mật không?</label>
+                    <label for="chatToggle" class="sub-container">Phần mềm này có tích hợp được với hệ thống cũ của công ty không?</label>
+                    <label for="chatToggle" class="sub-container">Chi phí triển khai, bảo trì và nâng cấp là bao nhiêu</label>
+                    <label for="chatToggle" class="sub-container-2">Đơn vị cung cấp hỗ trợ kỹ thuật và xử lý lỗi trong bao lâu và như thế nào?</label>
+                    <label for="chatToggle" class="last-row">
+                        <label for="chatToggle" class="sub-container">Khách hàng thực sự cần chức năng gì?</label>
                         <label for="chatToggle" class="open-label">Hỏi điều gì khác</label>
                         <!-- <button class="open-btn" data-bs-toggle="modal" data-bs-target="#chatModal">Hỏi điều gì khác</button> -->
-                    </div>
+                    </label>
                 </div>
             </div>
         </div>
@@ -50,6 +50,7 @@
         </div>
     </div>
     <input type="checkbox" id="chatToggle">
+    <div class="chat-overlay"></div>
     <div class="chat-sidebar">
         <div class="header">
             <h1>Trợ lý AI</h1>
@@ -59,15 +60,20 @@
             <!-- <button type="button" class="btn-close btn-close-white" data-bs-dismiss="#chatModal"></button> -->
         </div>
         <div class="body">
-            <p class="message">Hello</p>
-            <div class="message user_message">Hi</div>
+            <div class="message user_message">
+                <!-- Hi -->
+            </div>
+            <p class="message">
+                <!-- Hello -->
+            </p>
         </div>
         <div class="footer">
             <form action="">
-                <input type="text" id="chat-input" placeholder="Nhập câu hỏi">
-                <i class="bi bi-send-fill"></i>
+                <input type="text" id="chat-input" placeholder="Hỏi trợ lý AI">
+                <i class="bi bi-send-fill" onclick="sendMessage()"></i>
             </form>
         </div>
     </div>
+    <!-- <script src="./script.js"></script> -->
 </body>
 </html>
